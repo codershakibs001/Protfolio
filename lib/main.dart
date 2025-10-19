@@ -11,12 +11,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text('My Flutter App'),
-        ),
-        body: const Center(
-          child: Text('Hello, World!'),
-        ),
+        appBar: AppBar(title: const Text('My Flutter App')),
+        body: const Center(child: Text('Hello, Shakib!')),
       ),
     );
   }
